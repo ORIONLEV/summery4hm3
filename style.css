@@ -1,0 +1,13 @@
+section {
+    padding-top: 400px;
+    padding-bottom: 400px;
+    outline: 1px solid red;
+    background-color: gray;
+}
+
+img {
+    display: block;
+    width: 400px;
+    height: 400px; 
+    outline: 1px solid red;
+}
