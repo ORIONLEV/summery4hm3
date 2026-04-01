@@ -1,13 +1,45 @@
+body {
+    background-color: #f9f9f9;
+}
+
 section {
-    padding-top: 400px;
-    padding-bottom: 400px;
-    outline: 1px solid red;
-    background-color: gray;
+    display: flex;
+    justify-content: center;
+    padding: 100px 0;
+    min-height: 600px; 
+    border-bottom: 1px dashed #ccc;
+}
+
+.img-container {
+    position: relative;
+    text-align: center;
 }
 
 img {
     display: block;
     width: 400px;
-    height: 400px; 
-    outline: 1px solid red;
+    height: 400px;
+    object-fit: cover;
+    background-color: #e0e0e0; 
+    border-radius: 8px;
+    border: 2px solid black;
+}
+
+img.loaded {
+    opacity: 1;
+    transform: scale(1.02);
+}
+
+.load-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    cursor: pointer;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+.load-btn:hover {
+    background: #0056b3;
 }

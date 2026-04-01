@@ -1,35 +1,43 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css" integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-<link rel="stylesheet" href="./style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lazy Loading Demo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css">
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
 
+    <header>
+        <h1>Галерея з лінивим завантаженням</h1>
+        <p>Прокрутіть вниз, щоб побачити магію</p>
+    </header>
 
-<section>
-    <img src="" alt="" data-src="https://i.pinimg.com/736x/6d/a0/df/6da0dfef719804546c770c777951db63.jpg">
-</section>
-<section>
-    <img src="" alt="" data-src="https://i.pinimg.com/474x/6f/9c/c3/6f9cc3ce57e29ccecb1b416149525bb3.jpg">
-</section>
-<section>
-    <img src="" alt="" data-src="https://i.pinimg.com/originals/21/13/30/21133084c5f3cd90b4d8243c89783be1.jpg">
-</section>
-<section>
-    <img src="" alt="" data-src="https://i.pinimg.com/originals/12/6f/22/126f2281c1ed58a54ff5d9fc21f834f7.jpg">
-</section>
-<section>
-    <img src="" alt="" data-src="https://wallart.ua/wpmd/9329-orig.jpg">
-</section>
+    <section>
+        <div class="img-container">
+            <img class="lazy-image" src="https://img.goodfon.ru/wallpaper/big/d/1c/smailiki-zheltye-shary-ulybki.webp" 
+                 data-src="https://www.goodfon.ru/mood/wallpaper-smailiki-zheltye-shary-ulybki.html" alt=" 1">
+            <button class="load-btn">Завантажити зараз</button>
+        </div>
+    </section>
 
+    <section>
+        <div class="img-container">
+            <img class="lazy-image" src="https://img.goodfon.ru/wallpaper/big/d/1c/smailiki-zheltye-shary-ulybki.webp" 
+                 data-src="https://www.goodfon.ru/mood/wallpaper-smailiki-zheltye-shary-ulybki.html" alt=" 2">
+            <button class="load-btn">Завантажити зараз</button>
+        </div>
+    </section>
 
+    <section>
+        <div class="img-container">
+            <img class="lazy-image" src="https://img.goodfon.ru/wallpaper/big/d/1c/smailiki-zheltye-shary-ulybki.webp" 
+                 data-src="https://www.goodfon.ru/mood/wallpaper-smailiki-zheltye-shary-ulybki.html" alt=" 3">
+            <button class="load-btn">Завантажити зараз</button>
+        </div>
+    </section>
 
-
-
-  <script src="./js/test.js"></script>
+    <script src="./js/test.js"></script>
 </body>
 </html>
